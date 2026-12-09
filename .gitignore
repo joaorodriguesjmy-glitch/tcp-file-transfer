@@ -1,0 +1,15 @@
+# Arquivos compilados Java
+*.class
+out/
+bin/
+
+# Diretórios de teste locais (opcional: remova se quiser versionar pastas vazias)
+server-files/*
+client-files/*
+!server-files/.gitkeep
+!client-files/.gitkeep
+
+# Configurações de IDE
+.vscode/
+.idea/
+*.iml
